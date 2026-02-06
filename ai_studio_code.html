@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Manual Del Gamer | Tu guía definitiva</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { background-color: #0f172a; color: #f8fafc; }
+        .accent-border { border-bottom: 3px solid #8b5cf6; }
+        .card:hover { transform: translateY(-5px); transition: 0.3s; }
+    </style>
+</head>
+<body>
+
+    <!-- Navegación -->
+    <nav class="bg-slate-900 p-4 border-b border-slate-800 sticky top-0 z-50">
+        <div class="container mx-auto flex justify-between items-center">
+            <h1 class="text-2xl font-bold text-purple-500 tracking-tighter">EL MANUAL DEL <span class="text-white">GAMER</span></h1>
+            <ul class="hidden md:flex space-x-6 font-medium">
+                <li><a href="#" class="hover:text-purple-400">Procesadores</a></li>
+                <li><a href="#" class="hover:text-purple-400">Celulares</a></li>
+                <li><a href="#" class="hover:text-purple-400">Componentes</a></li>
+                <li><a href="#" class="hover:text-purple-400">Guías</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="container mx-auto py-16 px-4 text-center">
+        <h2 class="text-5xl font-extrabold mb-4">Domina el Hardware. <span class="text-purple-500">Gana la Partida.</span></h2>
+        <p class="text-slate-400 text-xl max-w-2xl mx-auto">Análisis honestos sobre los mejores procesadores, smartphones y periféricos para llevar tu experiencia al siguiente nivel.</p>
+    </header>
+
+    <!-- Artículos Destacados -->
+    <main class="container mx-auto px-4 pb-20">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            
+            <!-- Card 1: Procesadores -->
+            <div class="bg-slate-800 rounded-xl overflow-hidden card shadow-xl">
+                <img src="https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?auto=format&fit=crop&w=800" alt="CPU" class="w-full h-48 object-cover">
+                <div class="p-6">
+                    <span class="text-xs font-bold bg-purple-600 px-2 py-1 rounded">HARDWARE</span>
+                    <h3 class="text-xl font-bold mt-3 mb-2">Los mejores Procesadores de 2025</h3>
+                    <p class="text-slate-400 text-sm">Analizamos el rendimiento del Ryzen 9800X3D frente a la 15va generación de Intel.</p>
+                    <a href="#" class="inline-block mt-4 text-purple-400 font-bold hover:underline">Leer más →</a>
+                </div>
+            </div>
+
+            <!-- Card 2: Celulares -->
+            <div class="bg-slate-800 rounded-xl overflow-hidden card shadow-xl">
+                <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=800" alt="Smartphone" class="w-full h-48 object-cover">
+                <div class="p-6">
+                    <span class="text-xs font-bold bg-green-600 px-2 py-1 rounded">MÓVIL</span>
+                    <h3 class="text-xl font-bold mt-3 mb-2">Gaming en tu bolsillo: Top Smartphones</h3>
+                    <p class="text-slate-400 text-sm">¿Vale la pena un ROG Phone o el S25 Ultra es suficiente para jugar?</p>
+                    <a href="#" class="inline-block mt-4 text-purple-400 font-bold hover:underline">Leer más →</a>
+                </div>
+            </div>
+
+            <!-- Card 3: Guía -->
+            <div class="bg-slate-800 rounded-xl overflow-hidden card shadow-xl">
+                <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800" alt="Setup" class="w-full h-48 object-cover">
+                <div class="p-6">
+                    <span class="text-xs font-bold bg-blue-600 px-2 py-1 rounded">GUÍA</span>
+                    <h3 class="text-xl font-bold mt-3 mb-2">Arma tu PC con $800 dólares</h3>
+                    <p class="text-slate-400 text-sm">Guía paso a paso para elegir componentes equilibrados este año.</p>
+                    <a href="#" class="inline-block mt-4 text-purple-400 font-bold hover:underline">Leer más →</a>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-950 py-10 border-t border-slate-800">
+        <div class="container mx-auto px-4 text-center text-slate-500">
+            <p>© 2025 El Manual Del Gamer. Creado para los que nunca dejan de jugar.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
